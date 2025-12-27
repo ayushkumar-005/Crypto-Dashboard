@@ -1,16 +1,28 @@
-# React + Vite
+# 📊 Crypto Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, responsive **React + Vite** crypto dashboard that shows live cryptocurrency data, lets you **filter**, **sort**, and **limit** results, and provides a **detailed coin page** with a **7-day price chart**.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** https://crypto-dashboard-seven-fawn.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+-   **Live crypto market data** (top coins by market cap)
+-   **Filter** by coin name or symbol
+-   **Sort** by:
+    -   Market Cap (High → Low / Low → High)
+    -   Price (High → Low / Low → High)
+    -   24h Change (High → Low / Low → High)
+-   **Limit selector** (5 / 10 / 20 / 50 / 100)
+-   **Coin details page** with:
+    -   Rank, current price, market cap
+    -   24h high/low, 24h change
+    -   supply metrics, ATH/ATL, last updated
+    -   **7-day INR trend chart (Chart.js + time scale)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🧱 Tech Stack
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+-   **React (Vite)**
+-   **React Router**
+-   **Chart.js + react-chartjs-2**
+-   **date-fns**
+-   **react-spinners**
